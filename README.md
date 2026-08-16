@@ -1,3 +1,5 @@
+
+
 <p align="center">
     <h1 align="center">SeHDR: Single-Exposure HDR Scene Reconstruction via 3D Gaussian Bracketing</h1>
     <p align="center">
@@ -15,5 +17,4 @@
 
 
 ## :mega: News
-- [2025/06] Paper gets accepted by ICCV 2025! :tada::tada: Stay tuned, code is coming soon!
-
+- [2025/06] Paper was accepted by ICCV 2025! :tada::tada: Stay tuned, code is coming soon!
